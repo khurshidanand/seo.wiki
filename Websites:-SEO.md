@@ -14,7 +14,7 @@
 ## Email Campaigns & Landing Pages
 Build high-traffic landing pages to promote various digital products. 
 
-**Sample landing pages:
+**Sample landing pages:**
 * http://abketonutraoffers.com
 * https://advancedbionutritionaal.com/
 * https://enhancedlabs-slin.com/
